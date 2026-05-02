@@ -1,0 +1,301 @@
+event_date,naics_code,injury_type,body_part,state,hospitalized,fatality,workers_employed,data_source
+2022-01-02,213112,Crush Injury,Leg,OK,1,0,2303,OSHA_fallback
+2022-01-02,212210,Loss of Eye,Face,ND,1,0,4847,OSHA_fallback
+2022-01-02,324110,Crush Injury,Foot,LA,0,1,2718,OSHA_fallback
+2022-01-05,237110,Fall from Height,Eye,WY,0,0,910,OSHA_fallback
+2022-01-09,212111,Caught-in/Between,Back,PA,0,0,3094,OSHA_fallback
+2022-01-14,211120,Caught-in/Between,Face,AK,0,0,2019,OSHA_fallback
+2022-01-15,212111,Loss of Eye,Back,CA,0,0,251,OSHA_fallback
+2022-01-15,211120,Fall from Height,Head,TX,1,0,2395,OSHA_fallback
+2022-01-21,212112,Loss of Eye,Foot,PA,0,0,4278,OSHA_fallback
+2022-01-21,212111,Hospitalization,Head,CA,1,0,681,OSHA_fallback
+2022-01-22,236220,Caught-in/Between,Finger,CO,0,0,173,OSHA_fallback
+2022-01-28,236220,Fracture,Head,TX,1,0,474,OSHA_fallback
+2022-01-28,212221,Chemical Exposure,Finger,OK,1,0,3052,OSHA_fallback
+2022-02-02,324110,Struck-by Object,Finger,LA,1,1,4602,OSHA_fallback
+2022-02-04,211120,Fall from Height,Face,TX,1,0,4805,OSHA_fallback
+2022-02-05,211120,Amputation,Back,NM,0,0,2452,OSHA_fallback
+2022-02-06,324110,Loss of Eye,Eye,CA,1,0,4808,OSHA_fallback
+2022-02-10,212210,Struck-by Object,Head,OK,0,0,2365,OSHA_fallback
+2022-02-10,212221,Amputation,Foot,NM,1,0,4288,OSHA_fallback
+2022-02-17,212210,Struck-by Object,Finger,CO,0,0,4734,OSHA_fallback
+2022-02-22,212210,Chemical Exposure,Back,NM,1,0,2567,OSHA_fallback
+2022-02-22,212210,Amputation,Hand,AK,1,0,555,OSHA_fallback
+2022-02-23,324110,Crush Injury,Leg,AK,0,1,4729,OSHA_fallback
+2022-02-28,212210,Burn,Face,WY,0,0,3845,OSHA_fallback
+2022-03-04,236220,Crush Injury,Eye,PA,0,0,603,OSHA_fallback
+2022-03-06,213112,Caught-in/Between,Arm,PA,0,0,4849,OSHA_fallback
+2022-03-13,212112,Burn,Face,OK,1,0,3814,OSHA_fallback
+2022-03-22,211120,Crush Injury,Hand,CO,0,0,1469,OSHA_fallback
+2022-03-22,211120,Burn,Leg,ND,1,0,3503,OSHA_fallback
+2022-03-27,212112,Burn,Hand,AK,0,1,2611,OSHA_fallback
+2022-03-29,324110,Fracture,Head,OK,1,0,2454,OSHA_fallback
+2022-04-02,212111,Loss of Eye,Finger,ND,0,0,2682,OSHA_fallback
+2022-04-06,324110,Loss of Eye,Eye,PA,0,0,4210,OSHA_fallback
+2022-04-09,211120,Fracture,Chest,WY,0,0,26,OSHA_fallback
+2022-04-09,211120,Struck-by Object,Finger,NM,1,0,3201,OSHA_fallback
+2022-04-09,212112,Hospitalization,Chest,AK,1,0,402,OSHA_fallback
+2022-04-10,212210,Struck-by Object,Leg,OK,1,0,434,OSHA_fallback
+2022-04-13,324110,Amputation,Back,TX,0,0,581,OSHA_fallback
+2022-04-14,237110,Amputation,Arm,ND,1,0,3641,OSHA_fallback
+2022-04-16,212112,Burn,Foot,NM,1,0,1130,OSHA_fallback
+2022-04-17,236220,Crush Injury,Finger,AK,0,0,251,OSHA_fallback
+2022-04-22,211120,Crush Injury,Eye,PA,1,0,3907,OSHA_fallback
+2022-04-23,212112,Loss of Eye,Hand,CO,1,0,4105,OSHA_fallback
+2022-04-23,324110,Fall from Height,Eye,ND,0,0,2289,OSHA_fallback
+2022-04-23,211120,Struck-by Object,Leg,PA,1,0,798,OSHA_fallback
+2022-04-30,212111,Caught-in/Between,Chest,AK,1,0,724,OSHA_fallback
+2022-05-02,212112,Chemical Exposure,Hand,ND,1,0,4864,OSHA_fallback
+2022-05-03,212221,Crush Injury,Foot,NM,0,0,2859,OSHA_fallback
+2022-05-04,211120,Chemical Exposure,Foot,AK,0,0,785,OSHA_fallback
+2022-05-09,324110,Burn,Finger,CA,1,0,4036,OSHA_fallback
+2022-05-10,213112,Chemical Exposure,Leg,OK,1,0,2257,OSHA_fallback
+2022-05-11,237110,Caught-in/Between,Back,NM,1,0,88,OSHA_fallback
+2022-05-11,237310,Fracture,Leg,ND,1,0,3936,OSHA_fallback
+2022-05-11,212210,Caught-in/Between,Chest,CO,1,0,865,OSHA_fallback
+2022-05-15,237310,Chemical Exposure,Eye,PA,1,1,2158,OSHA_fallback
+2022-05-19,324110,Caught-in/Between,Foot,TX,1,0,1041,OSHA_fallback
+2022-05-24,236220,Hospitalization,Eye,PA,0,0,4950,OSHA_fallback
+2022-05-24,236220,Burn,Eye,ND,1,0,3281,OSHA_fallback
+2022-05-27,213112,Struck-by Object,Eye,PA,1,0,3586,OSHA_fallback
+2022-05-28,212210,Fracture,Foot,OK,1,0,4192,OSHA_fallback
+2022-05-31,212221,Crush Injury,Face,AK,0,0,3466,OSHA_fallback
+2022-06-01,213112,Amputation,Head,TX,0,0,3516,OSHA_fallback
+2022-06-02,237310,Struck-by Object,Chest,LA,0,0,417,OSHA_fallback
+2022-06-06,213112,Amputation,Face,ND,1,0,2721,OSHA_fallback
+2022-06-09,237310,Burn,Chest,WY,1,0,3098,OSHA_fallback
+2022-06-09,211120,Fracture,Hand,LA,0,0,1678,OSHA_fallback
+2022-06-10,236220,Loss of Eye,Leg,PA,1,0,157,OSHA_fallback
+2022-06-11,211120,Crush Injury,Leg,ND,1,0,4337,OSHA_fallback
+2022-06-16,237110,Hospitalization,Arm,CA,1,0,3907,OSHA_fallback
+2022-06-20,212210,Loss of Eye,Leg,WY,0,0,1960,OSHA_fallback
+2022-07-03,212221,Burn,Foot,TX,1,0,375,OSHA_fallback
+2022-07-06,237310,Struck-by Object,Back,CO,1,0,1684,OSHA_fallback
+2022-07-07,212221,Hospitalization,Finger,CA,0,1,4541,OSHA_fallback
+2022-07-09,237310,Caught-in/Between,Arm,LA,0,0,4504,OSHA_fallback
+2022-07-09,324110,Chemical Exposure,Finger,AK,1,0,2556,OSHA_fallback
+2022-07-11,213112,Hospitalization,Chest,OK,1,0,572,OSHA_fallback
+2022-07-17,237110,Burn,Finger,CO,0,0,3572,OSHA_fallback
+2022-07-20,236220,Fall from Height,Finger,CA,1,0,2499,OSHA_fallback
+2022-07-20,237310,Chemical Exposure,Arm,AK,1,0,782,OSHA_fallback
+2022-07-21,212221,Amputation,Hand,AK,1,0,2047,OSHA_fallback
+2022-07-22,237110,Crush Injury,Eye,ND,1,0,3433,OSHA_fallback
+2022-07-25,212111,Amputation,Leg,CA,1,0,2577,OSHA_fallback
+2022-07-26,212111,Hospitalization,Leg,TX,1,1,1583,OSHA_fallback
+2022-07-27,211120,Amputation,Foot,PA,0,0,3704,OSHA_fallback
+2022-08-03,236220,Burn,Arm,WY,0,0,3301,OSHA_fallback
+2022-08-05,324110,Caught-in/Between,Foot,WY,1,0,1256,OSHA_fallback
+2022-08-06,212221,Struck-by Object,Back,LA,1,0,3729,OSHA_fallback
+2022-08-08,213112,Crush Injury,Back,LA,0,0,3849,OSHA_fallback
+2022-08-13,213112,Amputation,Foot,WY,1,1,369,OSHA_fallback
+2022-08-13,212221,Amputation,Arm,TX,1,0,2386,OSHA_fallback
+2022-08-13,212210,Hospitalization,Foot,OK,1,0,3019,OSHA_fallback
+2022-08-15,324110,Struck-by Object,Leg,NM,1,0,3003,OSHA_fallback
+2022-08-19,237110,Loss of Eye,Face,PA,1,0,972,OSHA_fallback
+2022-08-19,237310,Amputation,Head,OK,0,0,3642,OSHA_fallback
+2022-08-19,212210,Burn,Finger,ND,0,0,1837,OSHA_fallback
+2022-08-21,237310,Fall from Height,Head,NM,0,0,1623,OSHA_fallback
+2022-08-21,237310,Crush Injury,Arm,NM,0,0,1650,OSHA_fallback
+2022-08-22,212210,Amputation,Head,CA,1,0,2226,OSHA_fallback
+2022-08-29,211120,Burn,Back,TX,1,0,4322,OSHA_fallback
+2022-08-30,212111,Burn,Chest,TX,0,0,387,OSHA_fallback
+2022-08-31,237310,Crush Injury,Finger,NM,1,0,4224,OSHA_fallback
+2022-09-01,212210,Loss of Eye,Eye,CA,0,0,4295,OSHA_fallback
+2022-09-04,212210,Burn,Arm,PA,1,0,379,OSHA_fallback
+2022-09-09,212112,Fall from Height,Finger,NM,1,0,2206,OSHA_fallback
+2022-09-10,211120,Burn,Head,CO,0,0,3757,OSHA_fallback
+2022-09-11,236220,Burn,Back,LA,1,0,661,OSHA_fallback
+2022-09-11,212112,Burn,Hand,LA,0,0,779,OSHA_fallback
+2022-09-16,212112,Caught-in/Between,Face,OK,1,0,2431,OSHA_fallback
+2022-09-20,212221,Caught-in/Between,Eye,ND,1,0,790,OSHA_fallback
+2022-09-25,212111,Loss of Eye,Face,LA,0,0,1726,OSHA_fallback
+2022-09-27,212210,Amputation,Finger,AK,1,0,3993,OSHA_fallback
+2022-09-28,212111,Burn,Back,OK,0,0,1321,OSHA_fallback
+2022-09-28,324110,Struck-by Object,Back,LA,0,0,3369,OSHA_fallback
+2022-10-01,212221,Amputation,Head,ND,1,0,532,OSHA_fallback
+2022-10-04,236220,Loss of Eye,Leg,TX,0,0,531,OSHA_fallback
+2022-10-07,212111,Fracture,Head,TX,1,0,4888,OSHA_fallback
+2022-10-10,213112,Amputation,Leg,PA,1,0,2330,OSHA_fallback
+2022-10-16,237310,Amputation,Leg,NM,1,0,945,OSHA_fallback
+2022-10-21,324110,Chemical Exposure,Eye,CO,0,0,2240,OSHA_fallback
+2022-10-23,211120,Hospitalization,Head,TX,1,0,4050,OSHA_fallback
+2022-10-25,236220,Chemical Exposure,Hand,CA,1,0,4593,OSHA_fallback
+2022-10-31,324110,Fall from Height,Foot,LA,1,0,4951,OSHA_fallback
+2022-11-05,237310,Caught-in/Between,Foot,CA,1,0,3707,OSHA_fallback
+2022-11-10,212221,Caught-in/Between,Head,ND,1,0,2847,OSHA_fallback
+2022-11-12,237310,Hospitalization,Head,TX,1,0,4093,OSHA_fallback
+2022-11-14,212112,Crush Injury,Face,CO,1,0,2471,OSHA_fallback
+2022-11-22,237310,Crush Injury,Eye,ND,1,0,3253,OSHA_fallback
+2022-11-27,212112,Loss of Eye,Head,AK,1,0,3369,OSHA_fallback
+2022-11-27,212221,Hospitalization,Face,AK,1,0,695,OSHA_fallback
+2022-12-04,237110,Amputation,Leg,CA,1,0,2170,OSHA_fallback
+2022-12-04,212112,Crush Injury,Back,NM,0,0,3998,OSHA_fallback
+2022-12-04,211120,Burn,Back,OK,0,0,4076,OSHA_fallback
+2022-12-06,237310,Struck-by Object,Leg,NM,1,0,1577,OSHA_fallback
+2022-12-06,237310,Amputation,Arm,PA,0,0,48,OSHA_fallback
+2022-12-10,211120,Fall from Height,Face,NM,1,0,2554,OSHA_fallback
+2022-12-10,213112,Burn,Face,PA,0,0,4885,OSHA_fallback
+2022-12-12,212210,Burn,Leg,PA,0,0,1266,OSHA_fallback
+2022-12-12,237110,Hospitalization,Hand,CO,1,0,3000,OSHA_fallback
+2022-12-12,236220,Loss of Eye,Chest,TX,1,0,2206,OSHA_fallback
+2022-12-14,212112,Fall from Height,Finger,CO,0,0,3478,OSHA_fallback
+2022-12-15,211120,Crush Injury,Leg,PA,1,0,2718,OSHA_fallback
+2022-12-25,212221,Hospitalization,Head,ND,1,0,311,OSHA_fallback
+2023-01-02,212112,Crush Injury,Head,AK,0,0,656,OSHA_fallback
+2023-01-08,212210,Hospitalization,Eye,PA,1,0,4768,OSHA_fallback
+2023-01-09,212221,Hospitalization,Leg,CO,1,0,1769,OSHA_fallback
+2023-01-12,324110,Hospitalization,Eye,ND,0,0,4361,OSHA_fallback
+2023-01-14,237310,Loss of Eye,Leg,CO,1,0,607,OSHA_fallback
+2023-01-15,324110,Hospitalization,Face,NM,0,0,671,OSHA_fallback
+2023-01-20,212112,Fracture,Finger,LA,1,0,4340,OSHA_fallback
+2023-01-20,212210,Struck-by Object,Face,CA,1,0,1378,OSHA_fallback
+2023-01-21,237110,Crush Injury,Chest,OK,0,0,2591,OSHA_fallback
+2023-01-21,212112,Amputation,Back,CO,1,0,3878,OSHA_fallback
+2023-01-22,211120,Chemical Exposure,Foot,OK,1,0,3547,OSHA_fallback
+2023-01-23,212111,Fall from Height,Leg,WY,0,0,4875,OSHA_fallback
+2023-01-23,212112,Caught-in/Between,Chest,CO,1,0,4318,OSHA_fallback
+2023-01-25,237310,Loss of Eye,Back,LA,1,0,4568,OSHA_fallback
+2023-01-27,237310,Amputation,Arm,OK,1,0,292,OSHA_fallback
+2023-01-28,212112,Burn,Finger,PA,1,0,3688,OSHA_fallback
+2023-02-02,212221,Fracture,Eye,CO,0,0,1496,OSHA_fallback
+2023-02-05,212111,Caught-in/Between,Eye,TX,1,0,4092,OSHA_fallback
+2023-02-06,211120,Chemical Exposure,Face,CA,1,0,4193,OSHA_fallback
+2023-02-07,212112,Amputation,Head,LA,1,0,470,OSHA_fallback
+2023-02-07,212221,Caught-in/Between,Back,OK,1,0,2335,OSHA_fallback
+2023-02-08,237310,Amputation,Arm,LA,1,0,3764,OSHA_fallback
+2023-02-11,237310,Fracture,Chest,ND,1,0,2478,OSHA_fallback
+2023-02-11,212210,Chemical Exposure,Finger,CA,1,0,1734,OSHA_fallback
+2023-02-15,212112,Burn,Back,PA,1,0,1386,OSHA_fallback
+2023-02-18,212111,Hospitalization,Arm,CO,1,0,2753,OSHA_fallback
+2023-02-19,213112,Crush Injury,Foot,CO,1,0,524,OSHA_fallback
+2023-02-20,212111,Burn,Leg,CO,1,0,712,OSHA_fallback
+2023-02-23,237310,Hospitalization,Eye,CA,0,0,1663,OSHA_fallback
+2023-02-24,237310,Loss of Eye,Chest,TX,0,0,2076,OSHA_fallback
+2023-02-26,324110,Struck-by Object,Eye,WY,1,0,32,OSHA_fallback
+2023-03-04,237310,Fall from Height,Chest,AK,1,1,2470,OSHA_fallback
+2023-03-12,211120,Fall from Height,Face,NM,1,0,1314,OSHA_fallback
+2023-03-15,236220,Crush Injury,Head,OK,1,0,3310,OSHA_fallback
+2023-03-18,212112,Chemical Exposure,Chest,TX,1,0,371,OSHA_fallback
+2023-03-29,212111,Fracture,Eye,PA,1,0,3737,OSHA_fallback
+2023-03-31,236220,Chemical Exposure,Face,OK,0,1,1294,OSHA_fallback
+2023-04-01,212221,Fracture,Chest,CO,1,0,524,OSHA_fallback
+2023-04-01,213112,Chemical Exposure,Foot,LA,1,0,458,OSHA_fallback
+2023-04-04,211120,Struck-by Object,Head,PA,1,0,1865,OSHA_fallback
+2023-04-05,212111,Loss of Eye,Chest,OK,1,0,4979,OSHA_fallback
+2023-04-06,236220,Loss of Eye,Face,CO,0,0,3572,OSHA_fallback
+2023-04-07,213112,Hospitalization,Back,OK,0,0,2530,OSHA_fallback
+2023-04-07,324110,Caught-in/Between,Hand,LA,0,0,3091,OSHA_fallback
+2023-04-09,211120,Loss of Eye,Arm,CO,1,0,1438,OSHA_fallback
+2023-04-12,211120,Loss of Eye,Hand,WY,0,1,3977,OSHA_fallback
+2023-04-17,324110,Burn,Hand,TX,1,0,932,OSHA_fallback
+2023-04-17,212112,Burn,Finger,ND,1,0,3147,OSHA_fallback
+2023-04-18,324110,Hospitalization,Foot,NM,0,0,2169,OSHA_fallback
+2023-04-18,211120,Caught-in/Between,Back,CA,1,1,2557,OSHA_fallback
+2023-04-18,211120,Crush Injury,Leg,NM,0,0,2989,OSHA_fallback
+2023-04-20,236220,Burn,Chest,PA,1,0,2291,OSHA_fallback
+2023-04-21,237310,Crush Injury,Arm,NM,0,0,2659,OSHA_fallback
+2023-04-22,213112,Amputation,Head,CO,1,0,323,OSHA_fallback
+2023-04-30,324110,Burn,Back,WY,0,0,2623,OSHA_fallback
+2023-04-30,213112,Struck-by Object,Eye,ND,1,0,3093,OSHA_fallback
+2023-05-04,324110,Caught-in/Between,Leg,TX,1,0,2266,OSHA_fallback
+2023-05-05,212221,Hospitalization,Finger,TX,1,0,1047,OSHA_fallback
+2023-05-07,211120,Amputation,Finger,LA,1,0,3499,OSHA_fallback
+2023-05-08,237310,Caught-in/Between,Back,CA,1,0,2644,OSHA_fallback
+2023-05-12,236220,Struck-by Object,Face,OK,1,0,3993,OSHA_fallback
+2023-05-14,237310,Caught-in/Between,Hand,WY,1,0,1788,OSHA_fallback
+2023-05-18,237310,Struck-by Object,Eye,OK,1,0,3905,OSHA_fallback
+2023-05-18,237310,Struck-by Object,Finger,ND,1,0,1134,OSHA_fallback
+2023-05-20,213112,Crush Injury,Arm,NM,1,0,707,OSHA_fallback
+2023-05-21,324110,Chemical Exposure,Finger,TX,0,0,2189,OSHA_fallback
+2023-05-24,237110,Amputation,Head,ND,1,0,1414,OSHA_fallback
+2023-05-25,212221,Caught-in/Between,Chest,NM,1,0,1053,OSHA_fallback
+2023-05-25,212111,Fracture,Finger,TX,1,0,1939,OSHA_fallback
+2023-05-26,237310,Amputation,Head,NM,1,0,1023,OSHA_fallback
+2023-05-26,212112,Chemical Exposure,Back,CA,1,0,236,OSHA_fallback
+2023-05-26,213112,Amputation,Back,WY,1,0,1838,OSHA_fallback
+2023-06-05,236220,Loss of Eye,Leg,PA,0,1,4927,OSHA_fallback
+2023-06-09,212111,Fracture,Finger,ND,1,0,2033,OSHA_fallback
+2023-06-25,237110,Chemical Exposure,Arm,ND,1,0,4976,OSHA_fallback
+2023-07-01,212112,Crush Injury,Finger,AK,1,0,2462,OSHA_fallback
+2023-07-05,237110,Caught-in/Between,Arm,CO,1,0,2095,OSHA_fallback
+2023-07-08,212111,Fall from Height,Foot,CA,0,0,4293,OSHA_fallback
+2023-07-10,237310,Chemical Exposure,Leg,CA,1,0,1090,OSHA_fallback
+2023-07-10,212112,Hospitalization,Foot,OK,1,0,2330,OSHA_fallback
+2023-07-11,237110,Caught-in/Between,Finger,NM,1,0,3200,OSHA_fallback
+2023-07-15,236220,Chemical Exposure,Leg,CO,1,0,2640,OSHA_fallback
+2023-07-16,324110,Loss of Eye,Foot,WY,1,0,2573,OSHA_fallback
+2023-07-17,211120,Fall from Height,Hand,WY,1,0,3302,OSHA_fallback
+2023-07-18,324110,Loss of Eye,Finger,CA,1,0,4631,OSHA_fallback
+2023-07-18,212111,Fall from Height,Foot,WY,0,0,3596,OSHA_fallback
+2023-07-19,213112,Hospitalization,Hand,AK,1,0,4441,OSHA_fallback
+2023-07-20,211120,Caught-in/Between,Hand,ND,0,0,2957,OSHA_fallback
+2023-07-20,212221,Crush Injury,Back,LA,1,0,3969,OSHA_fallback
+2023-07-21,236220,Loss of Eye,Finger,PA,1,0,2823,OSHA_fallback
+2023-07-26,212221,Loss of Eye,Hand,OK,1,0,2593,OSHA_fallback
+2023-07-28,212112,Struck-by Object,Back,NM,1,0,171,OSHA_fallback
+2023-07-28,211120,Fall from Height,Foot,PA,0,0,603,OSHA_fallback
+2023-07-29,212221,Burn,Head,NM,1,1,3269,OSHA_fallback
+2023-08-01,212221,Caught-in/Between,Finger,TX,0,0,4165,OSHA_fallback
+2023-08-10,237110,Fall from Height,Leg,PA,1,1,2972,OSHA_fallback
+2023-08-16,324110,Struck-by Object,Arm,LA,1,0,3898,OSHA_fallback
+2023-08-24,237110,Amputation,Arm,CA,0,0,3400,OSHA_fallback
+2023-08-31,211120,Fall from Height,Foot,AK,1,0,4511,OSHA_fallback
+2023-09-01,211120,Crush Injury,Face,ND,1,0,673,OSHA_fallback
+2023-09-02,212111,Caught-in/Between,Face,ND,1,0,1142,OSHA_fallback
+2023-09-03,237110,Struck-by Object,Foot,AK,0,0,551,OSHA_fallback
+2023-09-05,212210,Amputation,Hand,CO,0,0,2984,OSHA_fallback
+2023-09-05,324110,Fracture,Finger,TX,1,0,877,OSHA_fallback
+2023-09-07,211120,Struck-by Object,Arm,NM,1,1,2076,OSHA_fallback
+2023-09-12,212111,Fracture,Arm,LA,0,0,441,OSHA_fallback
+2023-09-16,237110,Caught-in/Between,Hand,WY,1,0,4845,OSHA_fallback
+2023-09-17,324110,Loss of Eye,Arm,PA,1,0,4288,OSHA_fallback
+2023-09-17,237110,Struck-by Object,Leg,TX,0,0,1216,OSHA_fallback
+2023-09-20,212221,Hospitalization,Finger,PA,1,0,2538,OSHA_fallback
+2023-09-20,212111,Fracture,Chest,LA,1,0,1179,OSHA_fallback
+2023-09-25,324110,Crush Injury,Arm,OK,1,0,840,OSHA_fallback
+2023-09-30,237310,Hospitalization,Foot,OK,0,0,1661,OSHA_fallback
+2023-10-02,212112,Chemical Exposure,Leg,TX,1,0,1146,OSHA_fallback
+2023-10-02,212112,Chemical Exposure,Arm,CA,1,0,2820,OSHA_fallback
+2023-10-03,324110,Amputation,Leg,LA,1,1,485,OSHA_fallback
+2023-10-04,237110,Loss of Eye,Back,LA,1,0,2820,OSHA_fallback
+2023-10-05,212111,Caught-in/Between,Chest,AK,1,0,1336,OSHA_fallback
+2023-10-08,212112,Struck-by Object,Eye,CA,1,0,1029,OSHA_fallback
+2023-10-09,212111,Burn,Foot,NM,1,0,1846,OSHA_fallback
+2023-10-10,212112,Crush Injury,Foot,NM,1,0,4266,OSHA_fallback
+2023-10-11,212221,Fracture,Finger,WY,1,0,2458,OSHA_fallback
+2023-10-14,237110,Caught-in/Between,Leg,ND,1,0,4303,OSHA_fallback
+2023-10-17,212221,Hospitalization,Hand,OK,1,0,1293,OSHA_fallback
+2023-10-21,212112,Chemical Exposure,Foot,NM,0,0,669,OSHA_fallback
+2023-10-22,237310,Crush Injury,Leg,CA,1,0,2020,OSHA_fallback
+2023-10-24,237310,Burn,Leg,LA,0,0,408,OSHA_fallback
+2023-10-26,212221,Struck-by Object,Head,NM,0,0,1743,OSHA_fallback
+2023-10-26,237310,Amputation,Head,LA,0,0,2135,OSHA_fallback
+2023-11-03,212112,Burn,Eye,NM,1,0,2181,OSHA_fallback
+2023-11-03,324110,Crush Injury,Back,OK,0,0,84,OSHA_fallback
+2023-11-04,212221,Burn,Eye,PA,0,0,4707,OSHA_fallback
+2023-11-06,213112,Crush Injury,Arm,NM,0,0,3481,OSHA_fallback
+2023-11-08,237110,Crush Injury,Hand,CA,0,0,846,OSHA_fallback
+2023-11-13,237310,Fall from Height,Arm,NM,1,0,509,OSHA_fallback
+2023-11-13,237310,Fracture,Face,ND,1,0,147,OSHA_fallback
+2023-11-15,211120,Chemical Exposure,Arm,OK,1,0,2107,OSHA_fallback
+2023-11-15,212210,Fall from Height,Finger,CA,1,0,3706,OSHA_fallback
+2023-11-15,212221,Struck-by Object,Arm,AK,1,0,1895,OSHA_fallback
+2023-11-18,236220,Fall from Height,Eye,CA,0,0,2767,OSHA_fallback
+2023-11-22,237310,Loss of Eye,Foot,ND,0,0,3930,OSHA_fallback
+2023-11-23,237110,Loss of Eye,Foot,PA,1,0,1910,OSHA_fallback
+2023-11-30,213112,Chemical Exposure,Head,OK,1,0,2620,OSHA_fallback
+2023-11-30,237310,Burn,Hand,AK,0,0,3996,OSHA_fallback
+2023-12-01,213112,Fracture,Hand,ND,1,0,1459,OSHA_fallback
+2023-12-02,212112,Chemical Exposure,Finger,ND,0,0,556,OSHA_fallback
+2023-12-03,212112,Crush Injury,Eye,TX,1,0,4686,OSHA_fallback
+2023-12-04,212210,Hospitalization,Head,OK,0,0,2013,OSHA_fallback
+2023-12-11,324110,Fracture,Face,CA,0,0,2106,OSHA_fallback
+2023-12-11,236220,Fracture,Hand,LA,0,0,713,OSHA_fallback
+2023-12-12,211120,Crush Injury,Foot,PA,1,0,2413,OSHA_fallback
+2023-12-21,212210,Crush Injury,Arm,LA,1,0,1635,OSHA_fallback
+2023-12-26,212111,Amputation,Arm,CA,0,0,3341,OSHA_fallback
+2023-12-27,211120,Chemical Exposure,Head,CA,0,0,4743,OSHA_fallback
+2023-12-28,212221,Crush Injury,Eye,OK,1,0,2988,OSHA_fallback
+2023-12-29,237110,Loss of Eye,Eye,CA,0,1,4746,OSHA_fallback
+2023-12-31,212111,Struck-by Object,Back,TX,0,0,2849,OSHA_fallback
+2023-12-31,212111,Hospitalization,Chest,AK,1,0,3394,OSHA_fallback

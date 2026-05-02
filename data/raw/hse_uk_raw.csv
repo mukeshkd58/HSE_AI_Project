@@ -1,0 +1,14 @@
+year,industry,fatal_injuries,rate_per_100k,data_source
+2023,Construction,45,1.62,HSE_UK_fallback
+2023,Agriculture,22,8.08,HSE_UK_fallback
+2023,Manufacturing,14,0.46,HSE_UK_fallback
+2023,Mining/Quarrying,3,2.31,HSE_UK_fallback
+2023,Waste/Recycling,8,6.83,HSE_UK_fallback
+2022,Construction,40,1.45,HSE_UK_fallback
+2022,Agriculture,29,10.61,HSE_UK_fallback
+2022,Manufacturing,22,0.73,HSE_UK_fallback
+2022,Mining/Quarrying,5,3.86,HSE_UK_fallback
+2022,Oil & Gas,2,1.2,HSE_UK_fallback
+2021,Construction,39,1.42,HSE_UK_fallback
+2021,Agriculture,34,12.44,HSE_UK_fallback
+2021,Manufacturing,25,0.82,HSE_UK_fallback

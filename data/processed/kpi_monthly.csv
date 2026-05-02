@@ -1,0 +1,145 @@
+period,location,total_recordables,total_LTI,near_misses,man_hours,TRIR,LTIFR,severity_rate
+2023-01,Al Khobar Offshore (KSA),4,0,1,17425.0,45.91,0.0,0.0
+2023-01,Jebel Ali Terminal (UAE),5,0,2,28455.0,35.144,0.0,0.0
+2023-01,Jubail Industrial City (KSA),1,0,1,16247.0,12.31,0.0,0.0
+2023-01,Musaffah Industrial (UAE),3,0,3,21603.0,27.774,0.0,0.0
+2023-01,Ras Tanura Refinery (KSA),1,0,1,12997.0,15.389,0.0,0.0
+2023-01,Ruwais Refinery (UAE),4,0,0,21011.0,38.076,0.0,0.0
+2023-01,SABIC Yanbu (KSA),2,0,4,28167.0,14.201,0.0,0.0
+2023-01,Takreer Processing (UAE),1,0,1,17803.0,11.234,0.0,0.0
+2023-02,Al Khobar Offshore (KSA),4,0,3,24455.0,32.713,0.0,0.0
+2023-02,Jebel Ali Terminal (UAE),4,0,0,21934.0,36.473,0.0,0.0
+2023-02,Jubail Industrial City (KSA),3,0,3,16457.0,36.458,0.0,0.0
+2023-02,Musaffah Industrial (UAE),0,0,2,15468.0,0.0,0.0,0.0
+2023-02,Ras Tanura Refinery (KSA),6,0,2,19877.0,60.37,0.0,0.0
+2023-02,Ruwais Refinery (UAE),0,0,0,17137.0,0.0,0.0,0.0
+2023-02,SABIC Yanbu (KSA),3,0,3,18719.0,32.053,0.0,0.0
+2023-02,Takreer Processing (UAE),3,0,0,21136.0,28.388,0.0,0.0
+2023-03,Al Khobar Offshore (KSA),4,0,2,27671.0,28.912,0.0,0.0
+2023-03,Jebel Ali Terminal (UAE),2,0,2,34889.0,11.465,0.0,0.0
+2023-03,Jubail Industrial City (KSA),5,0,1,22609.0,44.229,0.0,0.0
+2023-03,Musaffah Industrial (UAE),2,0,0,22584.0,17.712,0.0,0.0
+2023-03,Ras Tanura Refinery (KSA),2,0,0,16000.0,24.999,0.0,0.0
+2023-03,Ruwais Refinery (UAE),2,0,2,21485.0,18.617,0.0,0.0
+2023-03,SABIC Yanbu (KSA),2,0,2,16827.0,23.771,0.0,0.0
+2023-03,Takreer Processing (UAE),1,0,1,19677.0,10.164,0.0,0.0
+2023-04,Al Khobar Offshore (KSA),2,0,0,15720.0,25.445,0.0,0.0
+2023-04,Jebel Ali Terminal (UAE),4,0,6,21480.0,37.244,0.0,0.0
+2023-04,Jubail Industrial City (KSA),1,0,1,16662.0,12.003,0.0,0.0
+2023-04,Musaffah Industrial (UAE),3,1,0,12415.0,48.327,80.546,144.982
+2023-04,Ras Tanura Refinery (KSA),2,1,1,20586.0,19.43,48.576,48.576
+2023-04,Ruwais Refinery (UAE),7,0,3,25242.0,55.464,0.0,0.0
+2023-04,SABIC Yanbu (KSA),2,0,4,24242.0,16.5,0.0,0.0
+2023-04,Takreer Processing (UAE),5,0,1,28991.0,34.494,0.0,0.0
+2023-05,Al Khobar Offshore (KSA),0,0,10,17849.0,0.0,0.0,0.0
+2023-05,Jebel Ali Terminal (UAE),4,1,6,19841.0,40.321,50.401,221.764
+2023-05,Jubail Industrial City (KSA),4,1,5,18068.0,44.277,55.346,199.245
+2023-05,Musaffah Industrial (UAE),6,1,2,26334.0,45.569,37.974,22.784
+2023-05,Ras Tanura Refinery (KSA),6,1,6,19332.0,62.075,51.729,10.346
+2023-05,Ruwais Refinery (UAE),9,2,5,24660.0,72.992,81.103,8.11
+2023-05,SABIC Yanbu (KSA),9,5,14,29945.0,60.111,166.974,100.184
+2023-05,Takreer Processing (UAE),0,0,6,14462.0,0.0,0.0,0.0
+2023-06,Al Khobar Offshore (KSA),8,3,3,14675.0,109.031,204.433,136.289
+2023-06,Jebel Ali Terminal (UAE),6,2,8,22507.0,53.317,88.861,186.609
+2023-06,Jubail Industrial City (KSA),3,1,6,15245.0,39.357,65.594,0.0
+2023-06,Musaffah Industrial (UAE),3,2,4,17668.0,33.96,113.199,22.64
+2023-06,Ras Tanura Refinery (KSA),5,1,9,18910.0,52.883,52.883,95.189
+2023-06,Ruwais Refinery (UAE),4,1,7,18912.0,42.302,52.877,31.726
+2023-06,SABIC Yanbu (KSA),8,4,9,21351.0,74.938,187.345,65.571
+2023-06,Takreer Processing (UAE),11,1,6,26611.0,82.672,37.578,97.703
+2023-07,Al Khobar Offshore (KSA),6,1,5,16549.0,72.511,60.426,24.17
+2023-07,Jebel Ali Terminal (UAE),2,0,3,15819.0,25.287,0.0,0.0
+2023-07,Jubail Industrial City (KSA),2,1,8,22747.0,17.585,43.962,35.17
+2023-07,Musaffah Industrial (UAE),10,4,8,27985.0,71.468,142.936,64.321
+2023-07,Ras Tanura Refinery (KSA),5,2,4,18530.0,53.967,107.934,64.76
+2023-07,Ruwais Refinery (UAE),7,3,5,18039.0,77.608,166.303,166.303
+2023-07,SABIC Yanbu (KSA),9,3,11,22464.0,80.129,133.548,62.323
+2023-07,Takreer Processing (UAE),6,2,7,24142.0,49.707,82.844,41.422
+2023-08,Al Khobar Offshore (KSA),6,0,6,19351.0,62.011,0.0,0.0
+2023-08,Jebel Ali Terminal (UAE),9,0,3,22404.0,80.343,0.0,0.0
+2023-08,Jubail Industrial City (KSA),5,1,6,18829.0,53.11,53.11,42.488
+2023-08,Musaffah Industrial (UAE),6,2,13,19787.0,60.644,101.074,40.43
+2023-08,Ras Tanura Refinery (KSA),5,3,8,13674.0,73.132,219.396,87.758
+2023-08,Ruwais Refinery (UAE),4,3,9,23937.0,33.422,125.332,8.355
+2023-08,SABIC Yanbu (KSA),5,2,8,22333.0,44.778,89.555,17.911
+2023-08,Takreer Processing (UAE),3,2,7,16453.0,36.467,121.555,60.778
+2023-09,Al Khobar Offshore (KSA),6,3,10,21712.0,55.27,138.175,82.905
+2023-09,Jebel Ali Terminal (UAE),2,0,0,17154.0,23.318,0.0,0.0
+2023-09,Jubail Industrial City (KSA),3,0,10,27423.0,21.879,0.0,0.0
+2023-09,Musaffah Industrial (UAE),0,0,11,20151.0,0.0,0.0,0.0
+2023-09,Ras Tanura Refinery (KSA),6,2,10,22848.0,52.522,87.536,43.768
+2023-09,Ruwais Refinery (UAE),5,1,8,17626.0,56.734,56.734,22.694
+2023-09,SABIC Yanbu (KSA),4,1,3,15466.0,51.726,64.657,90.52
+2023-09,Takreer Processing (UAE),5,2,8,23325.0,42.872,85.745,17.149
+2023-10,Al Khobar Offshore (KSA),7,3,11,18972.0,73.795,158.132,168.674
+2023-10,Jebel Ali Terminal (UAE),3,0,0,28271.0,21.223,0.0,0.0
+2023-10,Jubail Industrial City (KSA),5,2,9,27938.0,35.794,71.588,42.953
+2023-10,Musaffah Industrial (UAE),6,0,2,17838.0,67.273,0.0,0.0
+2023-10,Ras Tanura Refinery (KSA),4,1,9,22133.0,36.145,45.181,18.072
+2023-10,Ruwais Refinery (UAE),5,1,9,28284.0,35.356,35.356,56.569
+2023-10,SABIC Yanbu (KSA),1,0,0,19157.0,10.44,0.0,0.0
+2023-10,Takreer Processing (UAE),7,1,3,20671.0,67.726,48.376,67.726
+2023-11,Al Khobar Offshore (KSA),7,2,8,21078.0,66.42,94.885,9.489
+2023-11,Jebel Ali Terminal (UAE),3,0,0,18025.0,33.288,0.0,0.0
+2023-11,Jubail Industrial City (KSA),3,0,0,23085.0,25.991,0.0,0.0
+2023-11,Musaffah Industrial (UAE),3,0,3,28588.0,20.987,0.0,0.0
+2023-11,Ras Tanura Refinery (KSA),3,1,4,17658.0,33.978,56.63,101.935
+2023-11,Ruwais Refinery (UAE),1,0,4,19310.0,10.357,0.0,0.0
+2023-11,SABIC Yanbu (KSA),1,0,0,18873.0,10.597,0.0,0.0
+2023-11,Takreer Processing (UAE),5,0,7,27477.0,36.394,0.0,0.0
+2023-12,Al Khobar Offshore (KSA),4,3,10,26413.0,30.288,113.579,7.572
+2023-12,Jebel Ali Terminal (UAE),2,0,0,12598.0,31.75,0.0,0.0
+2023-12,Jubail Industrial City (KSA),2,0,2,27056.0,14.784,0.0,0.0
+2023-12,Musaffah Industrial (UAE),1,0,13,27124.0,7.374,0.0,0.0
+2023-12,Ras Tanura Refinery (KSA),4,1,2,18976.0,42.159,52.699,0.0
+2023-12,Ruwais Refinery (UAE),4,0,2,23062.0,34.689,0.0,0.0
+2023-12,SABIC Yanbu (KSA),2,0,0,21487.0,18.616,0.0,0.0
+2023-12,Takreer Processing (UAE),4,1,12,20831.0,38.404,48.005,0.0
+2024-01,Al Khobar Offshore (KSA),3,1,7,20423.0,29.379,48.964,19.586
+2024-01,Jebel Ali Terminal (UAE),2,0,1,22907.0,17.462,0.0,0.0
+2024-01,Jubail Industrial City (KSA),3,0,0,14111.0,42.519,0.0,0.0
+2024-01,Musaffah Industrial (UAE),4,1,3,23740.0,33.698,42.123,33.698
+2024-01,Ras Tanura Refinery (KSA),0,0,1,29591.0,0.0,0.0,0.0
+2024-01,Ruwais Refinery (UAE),4,0,5,23473.0,34.081,0.0,0.0
+2024-01,SABIC Yanbu (KSA),1,0,0,18168.0,11.009,0.0,0.0
+2024-01,Takreer Processing (UAE),9,4,8,26327.0,68.371,151.936,197.516
+2024-02,Al Khobar Offshore (KSA),3,0,0,24740.0,24.252,0.0,0.0
+2024-02,Jebel Ali Terminal (UAE),2,0,1,16230.0,24.645,0.0,0.0
+2024-02,Jubail Industrial City (KSA),1,0,3,12661.0,15.796,0.0,0.0
+2024-02,Musaffah Industrial (UAE),3,0,7,21608.0,27.767,0.0,0.0
+2024-02,Ras Tanura Refinery (KSA),3,0,0,22694.0,26.439,0.0,0.0
+2024-02,Ruwais Refinery (UAE),0,0,0,16378.0,0.0,0.0,0.0
+2024-02,SABIC Yanbu (KSA),4,0,2,21914.0,36.506,0.0,0.0
+2024-02,Takreer Processing (UAE),3,0,4,20203.0,29.699,0.0,0.0
+2024-03,Al Khobar Offshore (KSA),2,0,0,23845.0,16.775,0.0,0.0
+2024-03,Jebel Ali Terminal (UAE),2,0,2,23475.0,17.04,0.0,0.0
+2024-03,Jubail Industrial City (KSA),7,0,0,22937.0,61.037,0.0,0.0
+2024-03,Musaffah Industrial (UAE),5,1,8,28469.0,35.126,35.126,0.0
+2024-03,Ras Tanura Refinery (KSA),4,0,0,17279.0,46.299,0.0,0.0
+2024-03,Ruwais Refinery (UAE),2,0,4,23328.0,17.147,0.0,0.0
+2024-03,SABIC Yanbu (KSA),4,0,4,20229.0,39.547,0.0,0.0
+2024-03,Takreer Processing (UAE),3,1,1,20890.0,28.722,47.87,134.037
+2024-04,Al Khobar Offshore (KSA),1,0,1,15769.0,12.683,0.0,0.0
+2024-04,Jebel Ali Terminal (UAE),7,2,12,26506.0,52.819,75.456,52.819
+2024-04,Jubail Industrial City (KSA),1,0,2,22043.0,9.073,0.0,0.0
+2024-04,Musaffah Industrial (UAE),4,1,4,19641.0,40.732,50.915,132.379
+2024-04,Ras Tanura Refinery (KSA),0,0,0,25386.0,0.0,0.0,0.0
+2024-04,Ruwais Refinery (UAE),2,0,6,23219.0,17.227,0.0,0.0
+2024-04,SABIC Yanbu (KSA),7,2,8,24419.0,57.333,81.904,114.666
+2024-04,Takreer Processing (UAE),5,0,2,23351.0,42.824,0.0,0.0
+2024-05,Al Khobar Offshore (KSA),4,0,3,18924.0,42.274,0.0,0.0
+2024-05,Jebel Ali Terminal (UAE),7,2,5,24530.0,57.072,81.531,73.378
+2024-05,Jubail Industrial City (KSA),7,2,1,21325.0,65.652,93.789,46.894
+2024-05,Musaffah Industrial (UAE),10,2,9,25690.0,77.852,77.852,62.282
+2024-05,Ras Tanura Refinery (KSA),2,1,5,15995.0,25.008,62.521,25.008
+2024-05,Ruwais Refinery (UAE),8,4,2,22322.0,71.678,179.196,134.397
+2024-05,SABIC Yanbu (KSA),6,1,3,27663.0,43.38,36.15,21.69
+2024-05,Takreer Processing (UAE),4,1,0,18625.0,42.953,53.691,53.691
+2024-06,Al Khobar Offshore (KSA),5,0,8,12770.0,78.309,0.0,0.0
+2024-06,Jebel Ali Terminal (UAE),5,1,8,15811.0,63.248,63.248,0.0
+2024-06,Jubail Industrial City (KSA),2,1,5,11806.0,33.881,84.704,152.466
+2024-06,Musaffah Industrial (UAE),6,2,5,13003.0,92.285,153.808,107.666
+2024-06,Ras Tanura Refinery (KSA),3,1,4,15924.0,37.68,62.8,0.0
+2024-06,Ruwais Refinery (UAE),3,0,4,10348.0,57.984,0.0,0.0
+2024-06,SABIC Yanbu (KSA),7,6,12,23026.0,60.801,260.574,147.659
+2024-06,Takreer Processing (UAE),1,0,4,13123.0,15.241,0.0,0.0

@@ -1,0 +1,37 @@
+{
+  "best_model": "Logistic Regression",
+  "best_auc": 0.5537,
+  "feature_names": [
+    "temperature",
+    "PPE_compliance",
+    "worker_fatigue",
+    "gas_levels_H2S_ppm",
+    "working_hours",
+    "supervision_level",
+    "near_miss_count_30d",
+    "equipment_enc",
+    "location_enc",
+    "work_category_enc",
+    "is_summer",
+    "is_night",
+    "temp_ppe_interact",
+    "fatigue_overtime"
+  ],
+  "model_scores": {
+    "Logistic Regression": {
+      "auc": 0.5537,
+      "f1": 0.4908,
+      "accuracy": 0.4334
+    },
+    "Random Forest": {
+      "auc": 0.5196,
+      "f1": 0.7701,
+      "accuracy": 0.822
+    },
+    "XGBoost": {
+      "auc": 0.5045,
+      "f1": 0.7614,
+      "accuracy": 0.8016
+    }
+  }
+}

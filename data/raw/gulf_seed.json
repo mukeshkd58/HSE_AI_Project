@@ -1,0 +1,31 @@
+{
+  "TRIR_benchmarks": {
+    "ADNOC_2023": 0.21,
+    "SaudiAramco_2023": 0.14,
+    "IndustryAvg_GCC_2023": 0.45
+  },
+  "LTIFR_benchmarks": {
+    "ADNOC_2023": 0.08,
+    "SaudiAramco_2023": 0.05,
+    "IndustryAvg_GCC_2023": 0.2
+  },
+  "common_incident_types_Gulf": [
+    "Heat Stress / Heat Stroke",
+    "Slip/Trip/Fall",
+    "Struck-by Object",
+    "Chemical Exposure (H2S)",
+    "Machinery Entanglement",
+    "Electrical Flash",
+    "Confined Space Incident",
+    "Dropped Object",
+    "Vehicle/Transport Collision",
+    "Fire & Explosion"
+  ],
+  "high_risk_months": [
+    6,
+    7,
+    8
+  ],
+  "avg_summer_temp_uae": 47.3,
+  "avg_summer_temp_ksa": 48.1
+}
